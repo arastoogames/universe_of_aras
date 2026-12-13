@@ -1,0 +1,2 @@
+# Install only after verifying NVIDIA GPU, driver and CUDA compatibility.
+cupy-cuda12x>=13.0

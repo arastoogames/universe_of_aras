@@ -1,0 +1,5 @@
+application:
+  name: Mathematical Universe Engine
+  version: 0.1.0
+  log_level: INFO
+  autosave_interval_seconds: 120

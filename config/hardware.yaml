@@ -1,0 +1,4 @@
+compute:
+  preferred_backend: auto
+  allow_cpu_fallback: true
+  gpu_memory_fraction: 0.80
